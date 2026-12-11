@@ -1,0 +1,9 @@
+# Local tooling/docs: normal line endings are fine.
+*.mjs text=auto
+src/effects/DeviceScreenFx.mjs text eol=lf
+src/effects/PortalDock.mjs text eol=lf
+*.js text=auto
+*.md text=auto
+*.json text=auto
+src/vendor/three-*.js -text
+src/actors/umbrella-seeker.js -text

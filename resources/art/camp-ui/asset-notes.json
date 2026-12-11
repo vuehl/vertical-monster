@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-10",
+  "method": "Built-in image_gen / imagegen skill",
+  "assets": [
+    {
+      "output": "resources/public/assets/ui-paper/camp-bench.webp",
+      "source": "resources/art/camp-ui/lab-header-generated.webp",
+      "reference": "C:/Users/Administrator/Downloads/新新包/新/研究所-浅紫炼金工坊.png",
+      "prompt": "Use case: precise-object-edit. Project-bound game background asset. Reconstruct ONLY the light lavender alchemy workshop illustration at the top of the attached reference screenshot. Landscape banner 2:1 aspect ratio, edge-to-edge scene, not a phone screenshot. Closely match this flat 2D cartoon style with dark purple clean outlines: lavender stone arch windows in back, purple masonry counter along the bottom, open mortar and pestle at left, short stack of warm brown books, little green potion flasks, large round green glass alembic and golden brass boiler at center, connected brass coiled tube and narrow canister at right, warm lantern and little succulent near right edge, wine-red cloth with gold trim on ends. Keep light lavender palette and green glass. Remove the phone frame, notch, all UI/menus/buttons, currency, labels and text. Reconstruct uninterrupted scene where overlays were. Top of scene must be complete, no dark holes. No characters, no text."
+    },
+    {
+      "output": "resources/public/assets/ui-paper/camp-portal.webp",
+      "source": "resources/art/camp-ui/camp-portal-reference.webp",
+      "reference": "codex-clipboard-5a1a3312-5c9f-44cf-af2c-58d9d440b642.png",
+      "method": "User-provided dark portal illustration, WebP export; static vortex visually replaced by opaque depth and procedural particles in source/src/ui/camp-magic.js."
+    }
+  ],
+  "restored": [
+    "Shop backdrop restored byte-for-byte to the supplied package.",
+    "Loading poster and loading code restored; no rotating gear."
+  ],
+  "effects": "Refinement of the purple-magenta procedural vortex: preserved silhouette and palette, higher-resolution drawing, finer layered filaments, a reusable soft mist texture, gently varying ribbon widths, smoothly moving highlights and motes, and dim inner eddies for depth. Soft bloom and floor-circle light stay below the hero. Animation updates at most 30 times per second and becomes static with reduced-motion settings.",
+  "effectReference": {
+    "reference": "C:/Users/Administrator/Downloads/huaban-7153109189.gif",
+    "method": "Visual motion and color reference only. The portal effect is drawn by source/src/ui/camp-magic.js; no reference frames, background or watermark are embedded."
+  }
+}

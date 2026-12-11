@@ -1,0 +1,280 @@
+{
+  "sourceArchive": "饱和度图标.zip",
+  "method": "Direct, unchanged PNG replacement; map confirmed against existing artwork.",
+  "icons": [
+    {
+      "source": "1.png",
+      "target": "resources/public/assets/items/ice-stone.png",
+      "sha256": "bffc71c1c5547d7d92cdcd397550b25e887b309bde5e8f7c118e5a5dcf0e8a44",
+      "retired": true
+    },
+    {
+      "source": "2.png",
+      "target": "resources/public/assets/items/bicycle.png",
+      "sha256": "7369f4f7ed1aa0ae3fb3a6717ffebeb24f2b0254524665dd78f097f721044f50"
+    },
+    {
+      "source": "3.png",
+      "target": "resources/public/assets/items/protein.png",
+      "sha256": "1b53e57cdf8f03cc315519c88cb17d1eb6f69f3163223c7be53e8b46dd296fec"
+    },
+    {
+      "source": "4.png",
+      "target": "resources/public/assets/items/rocky-helmet.png",
+      "sha256": "a1b0ebdaa9753f24222706b94573a3492872b170537022b185f1ef6bdbf40ec5"
+    },
+    {
+      "source": "5.png",
+      "target": "resources/public/assets/items/escape-rope.png",
+      "sha256": "dd6da2f27ba77739d8d6d4ee42d02ba9dff4da15d306144f918c84bc93f9515c",
+      "retired": true
+    },
+    {
+      "source": "6.png",
+      "target": "resources/public/assets/items/old-rod.png",
+      "sha256": "1da4b4826e6af240e476c6da57387f62404471fc8204c6c61eeb6bb1e29623ba",
+      "retired": true
+    },
+    {
+      "source": "7.png",
+      "target": "resources/public/assets/items/poke-flute.png",
+      "sha256": "43cbb615af96c1e75e9b1ae695ec6e700084d90f81ed0e4997a2e11e2d4c6a39"
+    },
+    {
+      "source": "8.png",
+      "target": "resources/public/assets/items/rare-candy.png",
+      "sha256": "4d97def23d51c9ea040898a77655b0b05193da70911e4f47c2276d929d6fa28c"
+    },
+    {
+      "source": "9.png",
+      "target": "resources/public/assets/items/dusk-stone.png",
+      "sha256": "afdc3349ddcf6e09e148ee935d2d7cb161e7526183caac9de8491d0015a2611a"
+    },
+    {
+      "source": "10.png",
+      "target": "resources/public/assets/items/honey.png",
+      "sha256": "045dcfa0e1b223e419bcc46a33e2f1509fa9bd1e97f2c9832888f79e289c34ee"
+    },
+    {
+      "source": "11.png",
+      "target": "resources/public/assets/items/revive.png",
+      "sha256": "d75e0b9ffe49a927b3d35730e8bb753f237637946d750af49b8b1e1b8b4b5327",
+      "retired": true
+    },
+    {
+      "source": "12.png",
+      "target": "resources/public/assets/items/star-piece-v.png",
+      "sha256": "98badbe1b1aa255e57ae5a47a9d9757a137ad2285831dab35b66c119616d5c0a"
+    },
+    {
+      "source": "13.png",
+      "target": "resources/public/assets/items/big-root.png",
+      "sha256": "9e81d300616745930a6a0f81fd75d0acf73fb5e92abdc5d3c2f5cea3d979cbc1"
+    },
+    {
+      "source": "14.png",
+      "target": "resources/public/assets/items/lucky-punch.png",
+      "sha256": "6bc9246e2b4127fa9d93e410b566417c56ab0e00b8f4ea860809bee2112ad605"
+    },
+    {
+      "source": "15.png",
+      "target": "resources/public/assets/items/elixir.png",
+      "sha256": "7d214c4eac939eba0fd9ff1b6cfa532e89a5dab7eeccc76ecddb3a13b66f4aab"
+    },
+    {
+      "source": "16.png",
+      "target": "resources/public/assets/items/thunder-stone.png",
+      "sha256": "e437db809ed5db414325aaecee71544ea8b52a0e95a35d442e577f2cbd6752da",
+      "retired": true
+    },
+    {
+      "source": "17.png",
+      "target": "resources/public/assets/items/smoke-ball.png",
+      "sha256": "d4c7e344fc344d12e52f26535a9b1ed4df5108c3a1f67f46a80848a4f7468ee4",
+      "retired": true
+    },
+    {
+      "source": "18.png",
+      "target": "resources/public/assets/items/expert-belt.png",
+      "sha256": "8721d887b36a04989a0dcbdc04d2e507c08d9d36dfff512167f6cda9c84ea8a5"
+    },
+    {
+      "source": "19.png",
+      "target": "resources/public/assets/items/x-defense.png",
+      "sha256": "ad658100607fb40068e7ff6e9d3e2ea1c31c32d3ad798ce3136bb97fd4751a44",
+      "retired": true
+    },
+    {
+      "source": "20.png",
+      "target": "resources/public/assets/items/stick.png",
+      "sha256": "ea00f1f10d59a1b8bb610c8da53f869519e0206efbd1b44054da5451ff53fc02"
+    },
+    {
+      "source": "21.png",
+      "target": "resources/public/assets/items/exp-candy.png",
+      "sha256": "0a06ad76bb8fb421fdb16331c8a55c7c84a2d9b29c373fc9a204450ab1e492f6"
+    },
+    {
+      "source": "22.png",
+      "target": "resources/public/assets/items/water-stone.png",
+      "sha256": "029e1bbf3abfa1e8637c2cd209b56863263c359d360087b94e1beb719d6caa61"
+    },
+    {
+      "source": "23.png",
+      "target": "resources/public/assets/items/super-lure.png",
+      "sha256": "0c1f24460369068fa32760e338f7a56f3215bd00061fc9c25573535e9ae26f7a"
+    },
+    {
+      "source": "24.png",
+      "target": "resources/public/assets/items/max-potion.png",
+      "sha256": "9aee940b12369fabcf6600cd9c2defbd0d77a77720ca61b533fcc000301c8fda"
+    },
+    {
+      "source": "25.png",
+      "target": "resources/public/assets/items/star-piece.png",
+      "sha256": "2720a25056152b2c8f2e2bc37f2c48d3ce7f587224f2c657c8f10cb0399251ea"
+    },
+    {
+      "source": "26.png",
+      "target": "resources/public/assets/items/x-speed.png",
+      "sha256": "5453a98c16e6c8fb6df7e271e2f254bbf52d7fb11fc5a593abfd3ef57795997a"
+    },
+    {
+      "source": "27.png",
+      "target": "resources/public/assets/items/master-ball.png",
+      "sha256": "21df7dd3deea09b62cef4b82ee0ca575e1390cd029b37935c195443e01c3b19e"
+    },
+    {
+      "source": "28.png",
+      "target": "resources/public/assets/items/cursed.png",
+      "sha256": "a7650c6a0fd485240554e58744564f4b44a85050fb7fdcd18407cd1e309de72d"
+    },
+    {
+      "source": "29.png",
+      "target": "resources/public/assets/items/comet-shard.png",
+      "sha256": "7c75a46fe5dce5c35ab5aaacd1e401bc5cba5a01c9adc760ff1e737f14a6f255"
+    },
+    {
+      "source": "30.png",
+      "target": "resources/public/assets/items/zinc.png",
+      "sha256": "4405d5d4f494f227a326edfb1f56dc688acc565fd5b61e8f1b9756bc9da60041"
+    },
+    {
+      "source": "31.png",
+      "target": "resources/public/assets/items/stardust.png",
+      "sha256": "91984957bb0240dde2174de5b9da926a76f47e80b5571714fea7a57ca72a2d10"
+    },
+    {
+      "source": "32.png",
+      "target": "resources/public/assets/items/sticky-barb.png",
+      "sha256": "9b7e94781abfd1186166e62031f6b3abc5c3e8994431dd8caed1efcc1b107dfc"
+    },
+    {
+      "source": "33.png",
+      "target": "resources/public/assets/items/ether.png",
+      "sha256": "29f23ff9d13928a3e1473b767c62c58f87d967d8f15a2876d3fe638a8d917217"
+    },
+    {
+      "source": "34.png",
+      "target": "resources/public/assets/items/dawn-stone.png",
+      "sha256": "7868306cab7852daf64069a3aa42bda8d3bba373e541831d91b42bafe766d0cb"
+    },
+    {
+      "source": "35.png",
+      "target": "resources/public/assets/items/assault-vest.png",
+      "sha256": "e1d3618831507830a60e81cddab4a549b6d35595a1a89bd72db5c05228725e2a"
+    },
+    {
+      "source": "36.png",
+      "target": "resources/public/assets/items/nugget-v.png",
+      "sha256": "538d4bafa68a0d213853843794dea58b65eb20daca05df5fe4adbefbb7aca608"
+    },
+    {
+      "source": "37.png",
+      "target": "resources/public/assets/items/repel.png",
+      "sha256": "b43593ad37dea8c402b71ed15ba7e400338a2d5c5beb957d5b5dbe111d93ae3e"
+    },
+    {
+      "source": "38.png",
+      "target": "resources/public/assets/items/razor-claw.png",
+      "sha256": "482d8645e590bfa244c0770c1ee1ae72d40a8b1333745269f33e31d16370e123"
+    },
+    {
+      "source": "39.png",
+      "target": "resources/public/assets/items/hp-up.png",
+      "sha256": "9b8e4374ae3dee1637fc58291f7d4a2e5aeb00ba217f42ed3c0e0f50063131f3"
+    },
+    {
+      "source": "40.png",
+      "target": "resources/public/assets/items/calcium.png",
+      "sha256": "5043fe74147e25f7540107890d930a6f984b9e14d976802bb98c03f042bce521"
+    },
+    {
+      "source": "41.png",
+      "target": "resources/public/assets/items/full-heal.png",
+      "sha256": "746151ae7491ffaee200abf7c190b2af61c9f44d86fb2dea8cfa9310d35446a8"
+    },
+    {
+      "source": "42.png",
+      "target": "resources/public/assets/items/fire-stone.png",
+      "sha256": "938a165bb8ce5ecce1542afa044252cb50d44b6711176431f7d73e0f23c34830",
+      "retired": true
+    },
+    {
+      "source": "43.png",
+      "target": "resources/public/assets/items/enigma-berry.png",
+      "sha256": "990313a612e54f1b135fe0ceaae8980d40e50a647d995eb1a3e1bcc11880e5de"
+    },
+    {
+      "source": "44.png",
+      "target": "resources/public/assets/items/shiny-stone.png",
+      "sha256": "21f081364c55bee2408ebe6b9de520618075f7193d226322ec381589793dcc37"
+    },
+    {
+      "source": "45.png",
+      "target": "resources/public/assets/items/carbos.png",
+      "sha256": "1c64600cdaa9ed409da71c9d5bb688a33651d9d7ec261b1a98e8e6ad96200f0a"
+    },
+    {
+      "source": "46.png",
+      "target": "resources/public/assets/items/x-attack.png",
+      "sha256": "0cb483db4e943688ffba1540b97272411f96562366a51415df13a8d2670e6c4e"
+    },
+    {
+      "source": "47.png",
+      "target": "resources/public/assets/items/tm-case.png",
+      "sha256": "8a7909b44b004b7c93c27c659974b37315533706b1616cb442c31ede6c571338"
+    },
+    {
+      "source": "48.png",
+      "target": "resources/public/assets/items/loaded-dice.png",
+      "sha256": "e2214f421b532c04693c124cf49d2e1badd06cc4a95af91eae6568d9042b09b6"
+    },
+    {
+      "source": "49.png",
+      "target": "resources/public/assets/items/super-potion.png",
+      "sha256": "0295f17b2f6859e4c891a8b82cd08020f1584632cc853bc332a4fe9d3fb30b9f"
+    },
+    {
+      "source": "50.png",
+      "target": "resources/public/assets/items/leaf-stone.png",
+      "sha256": "5ecaeb4f689859c3442f21a083fa0791fb1b4fcec49bb4befe099b5429ee21e8",
+      "retired": true
+    },
+    {
+      "source": "51.png",
+      "target": "resources/public/assets/items/iron.png",
+      "sha256": "c39e3a2de6635a5b14b861c92b82b48b416de2fee76c67af917ebdee4056de4d"
+    },
+    {
+      "source": "52.png",
+      "target": "resources/public/assets/items/pp-up.png",
+      "sha256": "bfe8ce5d69d7fdd4c3406d6aa7f9f416b8e8de9ef0ec3c6516e8f2cfaf8974c9"
+    },
+    {
+      "source": "53.png",
+      "target": "resources/public/assets/items/dire-hit.png",
+      "sha256": "1d22c12859f69cdbb39a1cd8fcfb9c4a189bc824871c073739c63bbb2f3e1f6b"
+    }
+  ]
+}

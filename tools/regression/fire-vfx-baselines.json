@@ -1,0 +1,28 @@
+{
+  "fireball": {
+    "flight": {
+      "shots": [
+        {
+          "x": -93,
+          "y": 0.8500038981437683,
+          "z": 89.00032806396484,
+          "vx": 0,
+          "vz": -23.998125076293945,
+          "size": 0.699999988079071,
+          "radius": 0.5,
+          "life": 0.6333332061767578,
+          "damage": 14.767999649047852
+        }
+      ]
+    },
+    "hit": {
+      "damage": 19.158643515192427,
+      "hitTargets": 1
+    }
+  },
+  "fireBreath": {
+    "qualities": "d6c147181bb39370fdea2fd96c923ebcb7c4594c2124a2c7a8cc46cef3dceaf1",
+    "directions": "9ec2a1f9bf7c61447b0cc650a906e1951e9169d95e933ff10c4356de3d64404f",
+    "lifecycle": "ef4fdbbc0beddb2a84a1472a45c9a546377ab1a6a3e0c6fd82ff32d204cfc501"
+  }
+}

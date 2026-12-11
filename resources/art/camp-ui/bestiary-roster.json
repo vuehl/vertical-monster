@@ -1,0 +1,17 @@
+{
+  "output": "resources/public/assets/ui-paper/bestiary-roster.webp",
+  "cellSize": 352,
+  "rows": ["collected", "uncollected-grayscale"],
+  "columns": [
+    {"species": 4, "source": "qingfangzhu-menu-hd.png", "crop": [205, 53, 844, 1121]},
+    {"species": 107, "source": "xiaoheipang-slam-hd.webp", "view": "front body and registered horn"},
+    {"species": 92, "source": "redrawn right portrait"},
+    {"species": 16, "source": "redrawn left portrait"},
+    {"species": 1001, "source": "monster-portraits.webp", "crop": [775, 18, 177, 155]}
+  ],
+  "redraw": {
+    "tool": "built-in image_gen",
+    "reference": "monster-portraits.webp, 帝江 and 青行灯 front portraits",
+    "prompt": "Use case: identity-preserve. Game asset: ONE transparent 2-column portrait atlas, editing the supplied reference atlas. Faithfully restore the exact same two small in-game sprites at HD resolution, 2:1 landscape canvas, centers of the two halves, each fully visible and padded, both the same apparent height. Trace visible forms exactly, re-ink fuzzy outlines with precise dark warm tapered cartoon lines, preserve existing flat cel shading and small highlights. LEFT: the same round orange-red faceless Dijiang in this EXACT orientation with a tiny red top bump, paired sets of folded black-tipped ivory wings aligned symmetrically on both sides of its body, two short plump feet. Keep the body blank as in reference, do not add facial features, a tail, or armor. RIGHT: the same turquoise paper-lantern ghost, single large mint eye with a vertical black slit, little side smile and single white fang, horizontal turquoise lantern ribs, dark teal upturned hat, pale mint flame above and below. Match the exact proportions, pose, silhouettes, colors and details in the reference. Clean game sprite ink quality with crisp smooth edges, no texture, background, shadows, lettering, ground plane, decorative sparkles or extra figures. Output genuinely transparent alpha."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "deviceOrientation": "portrait",
+  "iOSHighPerformance": true,
+  "iOSHighPerformance+": true,
+  "showStatusBar": false,
+  "subpackages": [
+    {"name": "play", "root": "play"},
+    {"name": "art", "root": "packs/art"},
+    {"name": "world", "root": "packs/world"},
+    {"name": "text", "root": "packs/text"},
+    {"name": "wind", "root": "packs/wind"}
+  ]
+}

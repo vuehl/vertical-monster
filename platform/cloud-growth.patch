@@ -1,0 +1,197 @@
+--- a/progress.go
++++ b/progress.go
+@@ -31,15 +31,87 @@
+ var mutationID = regexp.MustCompile("^[0-9a-f]{32}$")
+ var dbName = regexp.MustCompile("^[a-zA-Z0-9_]{1,64}$")
+ 
++// growth is optional on the wire so existing phone saves and older app versions remain valid.
++type heroProgress struct {
++	Form     int `json:"form"`
++	Failures int `json:"failures"`
++}
++type growthProgress struct {
++	Crystals    map[string]int64        `json:"crystals"`
++	Heroes      map[string]heroProgress `json:"heroes"`
++	League      []int                   `json:"league"`
++	DijiangPurchased *bool              `json:"dijiangPurchased,omitempty"`
++	ZhenzhenPurchased *bool             `json:"zhenzhenPurchased,omitempty"`
++	Pets        []int                   `json:"pets"`
++	EquippedPet *int                    `json:"equippedPet"`
++	PetSlots    int                     `json:"petSlots,omitempty"`
++	SecondPet   *int                    `json:"secondPet,omitempty"`
++}
++
++func (g *growthProgress) valid() bool {
++	if g == nil {
++		return true
++	}
++	keys := []string{"middle", "high"}
++	if _, legacy := g.Crystals["basic"]; legacy {
++		keys = append(keys, "basic")
++	}
++	if len(g.Crystals) != len(keys) || len(g.Heroes) != 2 || len(g.League) < 1 || len(g.League) > 2 || len(g.Pets) > 3 {
++		return false
++	}
++	for _, key := range keys {
++		if v, ok := g.Crystals[key]; !ok || v < 0 || v > 9007199254740991 {
++			return false
++		}
++	}
++	for key, h := range g.Heroes {
++		if h.Failures < 0 || h.Failures > 4 {
++			return false
++		}
++		switch key {
++		case "4":
++			if h.Form != 4 && h.Form != 5 && h.Form != 6 {
++				return false
++			}
++		case "16":
++			if h.Form != 16 && h.Form != 17 && h.Form != 18 && h.Form != 58 && h.Form != 59 {
++				return false
++			}
++		default:
++			return false
++		}
++	}
++	seen := map[int]bool{}
++	for _, id := range g.League {
++		if (id != 4 && id != 16) || seen[id] {
++			return false
++		}
++		seen[id] = true
++	}
++	owned := map[int]bool{}
++	for _, id := range g.Pets {
++		if (id != 107 && id != 92 && id != 1001 && id != 2001 && id != 2002 && id != 2003) || owned[id] {
++			return false
++		}
++		owned[id] = true
++	}
++	// Zero slots on the wire denotes a legacy client.
++	if g.PetSlots < 0 || g.PetSlots > 2 || (g.EquippedPet != nil && !owned[*g.EquippedPet]) {
++		return false
++	}
++	return g.SecondPet == nil || (g.PetSlots == 2 && g.EquippedPet != nil && *g.SecondPet != *g.EquippedPet && owned[*g.SecondPet])
++}
++
+ type saveData struct {
+-	Stardust int64          `json:"stardust"`
+-	Total    int64          `json:"totalStardust"`
+-	Lab      map[string]int `json:"lab"`
+-	Stages   map[string]int `json:"stages"`
++	Growth   *growthProgress `json:"growth,omitempty"`
++	Stardust int64           `json:"stardust"`
++	Total    int64           `json:"totalStardust"`
++	Lab      map[string]int  `json:"lab"`
++	Stages   map[string]int  `json:"stages"`
+ }
+ 
+ func (s saveData) valid() bool {
+-	if s.Stardust < 0 || s.Total < s.Stardust || s.Total > 9007199254740991 || s.Lab == nil || len(s.Lab) > 128 {
++	if !s.Growth.valid() || s.Stardust < 0 || s.Total < s.Stardust || s.Total > 9007199254740991 || s.Lab == nil || len(s.Lab) > 128 {
+ 		return false
+ 	}
+ 	if _, ok := s.Stages["forest"]; !ok || len(s.Stages) > 4 {
+@@ -246,6 +318,28 @@
+ 			return current, 0, err
+ 		}
+ 	}
++	// An older client can still earn stars and buy research. Preserve the
++	// collection it did not understand when replacing the rest of its payload.
++	if req.Progress.Growth == nil && current.Progress.Growth != nil {
++		req.Progress.Growth = current.Progress.Growth
++	} else if next, old := req.Progress.Growth, current.Progress.Growth; next != nil && old != nil && next.PetSlots == 0 && old.PetSlots == 2 {
++		next.PetSlots, next.SecondPet = old.PetSlots, old.SecondPet
++		if !next.valid() {
++			next.SecondPet = nil
++		}
++	}
++	if next, old := req.Progress.Growth, current.Progress.Growth; next != nil && old != nil && next.DijiangPurchased == nil {
++		next.DijiangPurchased = old.DijiangPurchased
++	}
++	if next, old := req.Progress.Growth, current.Progress.Growth; next != nil && old != nil && next.ZhenzhenPurchased == nil {
++		next.ZhenzhenPurchased = old.ZhenzhenPurchased
++	}
++	if req.Progress.Growth != nil {
++		raw, err = json.Marshal(req.Progress)
++		if err != nil {
++			return current, 0, err
++		}
++	}
+ 	_, err = tx.ExecContext(ctx, "UPDATE ziling_progress SET revision=revision+1,payload=? WHERE owner=?", raw, owner)
+ 	if err != nil {
+ 		return current, 0, err
+@@ -344,6 +438,9 @@
+ 	case "/stages":
+ 		reply(200, state.Progress.Stages)
+ 	default:
+-		reply(status, state)
+-	}
+-}
++		reply(status, struct {
++			cloudSave
++			GrowthVersion int `json:"growthVersion"`
++		}{state, 6})
++	}
++}
+--- /dev/null
++++ b/growth_progress_test.go
+@@ -0,0 +1,57 @@
++package main
++
++import "testing"
++
++func TestGrowthSaveValidation(t *testing.T) {
++	s := saveData{Lab: map[string]int{}, Stages: map[string]int{"forest": 1}}
++	if !s.valid() {
++		t.Fatal("legacy save rejected")
++	}
++	id := 2001
++	g := &growthProgress{Crystals: map[string]int64{"middle": 20, "high": 0}, Heroes: map[string]heroProgress{"4": {Form: 5}, "16": {Form: 58, Failures: 4}}, League: []int{4, 16}, Pets: []int{2001}, EquippedPet: &id}
++	s.Growth = g
++	if !s.valid() {
++		t.Fatal("valid growth rejected")
++	}
++	g.Crystals["basic"] = 50
++	if !s.valid() {
++		t.Fatal("legacy crystals rejected")
++	}
++	delete(g.Crystals, "basic")
++	id = 2002
++	if s.valid() {
++		t.Fatal("unowned equipped pet")
++	}
++	id = 2001
++	second := 2002
++	g.Pets, g.SecondPet = []int{2001, 2002}, &second
++	if g.valid() {
++		t.Fatal("second pet without an unlocked slot")
++	}
++	g.PetSlots = 2
++	if !g.valid() {
++		t.Fatal("valid pair of pets rejected")
++	}
++	second = 2001
++	if g.valid() {
++		t.Fatal("duplicate equipped pet")
++	}
++	g.SecondPet, g.PetSlots = nil, 3
++	if g.valid() {
++		t.Fatal("too many pet slots")
++	}
++	g.PetSlots = 1
++	g.Heroes["16"] = heroProgress{Form: 5}
++	if s.valid() {
++		t.Fatal("cross-family form")
++	}
++	g.Heroes["16"] = heroProgress{Form: 17, Failures: 5}
++	if s.valid() {
++		t.Fatal("invalid failure count")
++	}
++	g.Heroes["16"] = heroProgress{Form: 16}
++	g.Crystals["middle"] = -1
++	if s.valid() {
++		t.Fatal("negative crystals")
++	}
++}

@@ -1,0 +1,450 @@
+{
+  "tile": 256,
+  "columns": 16,
+  "rows": 15,
+  "padding": 4,
+  "clips": {
+    "wake": {
+      "first": 0,
+      "count": 14,
+      "fps": 24,
+      "source": "醉拳-技能04-醉崩肘/火焰喷射",
+      "sourceFrames": 15,
+      "activeFrames": 14,
+      "frames": [
+        "fire_jet0001.png",
+        "fire_jet0002.png",
+        "fire_jet0003.png",
+        "fire_jet0004.png",
+        "fire_jet0005.png",
+        "fire_jet0006.png",
+        "fire_jet0007.png",
+        "fire_jet0008.png",
+        "fire_jet0009.png",
+        "fire_jet0010.png",
+        "fire_jet0011.png",
+        "fire_jet0012.png",
+        "fire_jet0013.png",
+        "fire_jet0014.png"
+      ],
+      "crop": {
+        "left": 8,
+        "top": 13,
+        "width": 772,
+        "height": 421
+      }
+    },
+    "curl": {
+      "first": 14,
+      "count": 9,
+      "fps": 24,
+      "source": "醉拳-技能04-醉崩肘/火焰拖尾",
+      "sourceFrames": 10,
+      "activeFrames": 9,
+      "frames": [
+        "fire_tail0001.png",
+        "fire_tail0002.png",
+        "fire_tail0003.png",
+        "fire_tail0004.png",
+        "fire_tail0005.png",
+        "fire_tail0006.png",
+        "fire_tail0007.png",
+        "fire_tail0008.png",
+        "fire_tail0009.png"
+      ],
+      "crop": {
+        "left": 8,
+        "top": 10,
+        "width": 454,
+        "height": 450
+      }
+    },
+    "charge": {
+      "first": 23,
+      "count": 6,
+      "fps": 24,
+      "source": "醉拳-技能03-醉乱打/3星/蓄力",
+      "sourceFrames": 7,
+      "activeFrames": 6,
+      "frames": [
+        "power0001.png",
+        "power0002.png",
+        "power0003.png",
+        "power0004.png",
+        "power0005.png",
+        "power0006.png"
+      ],
+      "crop": {
+        "left": 15,
+        "top": 18,
+        "width": 635,
+        "height": 470
+      }
+    },
+    "burst": {
+      "first": 29,
+      "count": 16,
+      "fps": 24,
+      "source": "醉拳-技能09-醉喷火/爆点02",
+      "sourceFrames": 36,
+      "activeFrames": 36,
+      "frames": [
+        "1_00.png",
+        "1_02.png",
+        "1_05.png",
+        "1_07.png",
+        "1_09.png",
+        "1_12.png",
+        "1_14.png",
+        "1_16.png",
+        "1_19.png",
+        "1_21.png",
+        "1_23.png",
+        "1_26.png",
+        "1_28.png",
+        "1_30.png",
+        "1_33.png",
+        "1_35.png"
+      ],
+      "crop": {
+        "left": 76,
+        "top": 69,
+        "width": 661,
+        "height": 566
+      }
+    },
+    "ring": {
+      "first": 45,
+      "count": 20,
+      "fps": 24,
+      "source": "huoquan/huoquan",
+      "sourceFrames": 20,
+      "activeFrames": 20,
+      "frames": [
+        "huoquan_00000.png",
+        "huoquan_00001.png",
+        "huoquan_00002.png",
+        "huoquan_00003.png",
+        "huoquan_00004.png",
+        "huoquan_00005.png",
+        "huoquan_00006.png",
+        "huoquan_00007.png",
+        "huoquan_00008.png",
+        "huoquan_00009.png",
+        "huoquan_00010.png",
+        "huoquan_00011.png",
+        "huoquan_00012.png",
+        "huoquan_00013.png",
+        "huoquan_00014.png",
+        "huoquan_00015.png",
+        "huoquan_00016.png",
+        "huoquan_00017.png",
+        "huoquan_00018.png",
+        "huoquan_00019.png"
+      ],
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 962,
+        "height": 723
+      }
+    },
+    "crack": {
+      "first": 65,
+      "count": 12,
+      "fps": 24,
+      "source": "醉拳-技能05-醉狂舞/地裂",
+      "sourceFrames": 16,
+      "activeFrames": 16,
+      "frames": [
+        "2_00.png",
+        "2_01.png",
+        "2_03.png",
+        "2_04.png",
+        "2_05.png",
+        "2_07.png",
+        "2_08.png",
+        "2_10.png",
+        "2_11.png",
+        "2_12.png",
+        "2_14.png",
+        "2_15.png"
+      ],
+      "crop": {
+        "left": 15,
+        "top": 0,
+        "width": 601,
+        "height": 365
+      }
+    },
+    "eruption": {
+      "first": 77,
+      "count": 18,
+      "fps": 24,
+      "source": "醉拳-技能11-醉千坛/酒坛爆炸/jiutanbaozha",
+      "sourceFrames": 99,
+      "activeFrames": 24,
+      "frames": [
+        "jiutanbaozha_00075.png",
+        "jiutanbaozha_00076.png",
+        "jiutanbaozha_00078.png",
+        "jiutanbaozha_00079.png",
+        "jiutanbaozha_00080.png",
+        "jiutanbaozha_00082.png",
+        "jiutanbaozha_00083.png",
+        "jiutanbaozha_00084.png",
+        "jiutanbaozha_00086.png",
+        "jiutanbaozha_00087.png",
+        "jiutanbaozha_00089.png",
+        "jiutanbaozha_00090.png",
+        "jiutanbaozha_00091.png",
+        "jiutanbaozha_00093.png",
+        "jiutanbaozha_00094.png",
+        "jiutanbaozha_00095.png",
+        "jiutanbaozha_00097.png",
+        "jiutanbaozha_00098.png"
+      ],
+      "crop": {
+        "left": 52,
+        "top": 151,
+        "width": 1455,
+        "height": 1088
+      }
+    },
+    "meteorHit": {
+      "first": 95,
+      "count": 16,
+      "fps": 24,
+      "source": "醉拳-技能11-醉千坛/下落爆炸/xialuobaozha",
+      "sourceFrames": 74,
+      "activeFrames": 31,
+      "frames": [
+        "xialuobaozha_00043.png",
+        "xialuobaozha_00045.png",
+        "xialuobaozha_00047.png",
+        "xialuobaozha_00049.png",
+        "xialuobaozha_00051.png",
+        "xialuobaozha_00053.png",
+        "xialuobaozha_00055.png",
+        "xialuobaozha_00057.png",
+        "xialuobaozha_00059.png",
+        "xialuobaozha_00061.png",
+        "xialuobaozha_00063.png",
+        "xialuobaozha_00065.png",
+        "xialuobaozha_00067.png",
+        "xialuobaozha_00069.png",
+        "xialuobaozha_00071.png",
+        "xialuobaozha_00073.png"
+      ],
+      "crop": {
+        "left": 21,
+        "top": 115,
+        "width": 838,
+        "height": 652
+      }
+    },
+    "meteor": {
+      "first": 111,
+      "count": 12,
+      "fps": 24,
+      "source": "醉拳-技能11-醉千坛/子弹/zidan",
+      "sourceFrames": 60,
+      "activeFrames": 17,
+      "frames": [
+        "zidan_00040.png",
+        "zidan_00041.png",
+        "zidan_00043.png",
+        "zidan_00044.png",
+        "zidan_00046.png",
+        "zidan_00047.png",
+        "zidan_00049.png",
+        "zidan_00050.png",
+        "zidan_00052.png",
+        "zidan_00053.png",
+        "zidan_00055.png",
+        "zidan_00056.png"
+      ],
+      "crop": {
+        "left": 123,
+        "top": 25,
+        "width": 343,
+        "height": 1844
+      }
+    },
+    "pillar": {
+      "first": 123,
+      "count": 24,
+      "fps": 24,
+      "source": "醉拳-技能12-醉腾云/龙头受击",
+      "sourceFrames": 67,
+      "activeFrames": 36,
+      "frames": [
+        "ltsj_00031.png",
+        "ltsj_00033.png",
+        "ltsj_00034.png",
+        "ltsj_00036.png",
+        "ltsj_00037.png",
+        "ltsj_00039.png",
+        "ltsj_00040.png",
+        "ltsj_00042.png",
+        "ltsj_00043.png",
+        "ltsj_00045.png",
+        "ltsj_00046.png",
+        "ltsj_00048.png",
+        "ltsj_00049.png",
+        "ltsj_00051.png",
+        "ltsj_00052.png",
+        "ltsj_00054.png",
+        "ltsj_00055.png",
+        "ltsj_00057.png",
+        "ltsj_00058.png",
+        "ltsj_00060.png",
+        "ltsj_00061.png",
+        "ltsj_00063.png",
+        "ltsj_00064.png",
+        "ltsj_00066.png"
+      ],
+      "crop": {
+        "left": 95,
+        "top": 38,
+        "width": 1166,
+        "height": 973
+      }
+    },
+    "seal": {
+      "first": 147,
+      "count": 10,
+      "fps": 24,
+      "source": "醉拳-技能12-醉腾云/上踢牵引",
+      "sourceFrames": 26,
+      "activeFrames": 14,
+      "frames": [
+        "stqy_00012.png",
+        "stqy_00013.png",
+        "stqy_00015.png",
+        "stqy_00016.png",
+        "stqy_00018.png",
+        "stqy_00019.png",
+        "stqy_00021.png",
+        "stqy_00022.png",
+        "stqy_00024.png",
+        "stqy_00025.png"
+      ],
+      "crop": {
+        "left": 123,
+        "top": 123,
+        "width": 914,
+        "height": 914
+      }
+    },
+    "blade": {
+      "first": 157,
+      "count": 12,
+      "fps": 24,
+      "source": "形意拳-技能6-螳螂削腕/刀光",
+      "sourceFrames": 16,
+      "activeFrames": 16,
+      "frames": [
+        "daoguang_00019.png",
+        "daoguang_00020.png",
+        "daoguang_00022.png",
+        "daoguang_00023.png",
+        "daoguang_00024.png",
+        "daoguang_00026.png",
+        "daoguang_00027.png",
+        "daoguang_00029.png",
+        "daoguang_00030.png",
+        "daoguang_00031.png",
+        "daoguang_00033.png",
+        "daoguang_00034.png"
+      ],
+      "crop": {
+        "left": 72,
+        "top": 68,
+        "width": 1447,
+        "height": 797
+      }
+    },
+    "fang": {
+      "first": 169,
+      "count": 14,
+      "fps": 40,
+      "source": "tools/fire-fang-drawing.mjs; existing game Fang silhouette",
+      "width": 512,
+      "height": 512,
+      "revision": "closed-jaw-impact-20261117"
+    },
+    "rake": {
+      "first": 183,
+      "count": 12,
+      "fps": 30,
+      "source": "tools/fire-scratch-drawing.mjs; code-drawn melee ink strokes",
+      "width": 512,
+      "height": 512
+    },
+    "scratchHit": {
+      "first": 195,
+      "count": 10,
+      "fps": 40,
+      "source": "tools/fire-scratch-drawing.mjs; single wound",
+      "width": 512,
+      "height": 512
+    },
+    "windCut": {
+      "first": 205,
+      "count": 10,
+      "fps": 30,
+      "source": "如来神掌-技能7-金波震岳/如来神掌_技能7_金波震岳/弹道",
+      "sourceFrames": 10,
+      "frames": [
+        "dandao_00.png",
+        "dandao_01.png",
+        "dandao_02.png",
+        "dandao_03.png",
+        "dandao_04.png",
+        "dandao_05.png",
+        "dandao_06.png",
+        "dandao_07.png",
+        "dandao_08.png",
+        "dandao_09.png"
+      ],
+      "crop": {
+        "left": 154,
+        "top": 96,
+        "width": 592,
+        "height": 645
+      }
+    },
+    "windHit": {
+      "first": 215,
+      "count": 16,
+      "fps": 30,
+      "source": "形意拳-技能6-螳螂削腕/爆点",
+      "sourceFrames": 16,
+      "frames": [
+        "baodian_00021.png",
+        "baodian_00022.png",
+        "baodian_00023.png",
+        "baodian_00024.png",
+        "baodian_00025.png",
+        "baodian_00026.png",
+        "baodian_00027.png",
+        "baodian_00028.png",
+        "baodian_00029.png",
+        "baodian_00030.png",
+        "baodian_00031.png",
+        "baodian_00032.png",
+        "baodian_00033.png",
+        "baodian_00034.png",
+        "baodian_00035.png",
+        "baodian_00036.png"
+      ],
+      "crop": {
+        "left": 102,
+        "top": 75,
+        "width": 1113,
+        "height": 895
+      }
+    }
+  }
+}

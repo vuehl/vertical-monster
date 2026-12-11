@@ -1,0 +1,24 @@
+{
+  "fps": 24,
+  "frames": 120,
+  "columns": 30,
+  "rowsPerDirection": 4,
+  "cell": 96,
+  "views": [
+    1,
+    2,
+    5,
+    8,
+    7,
+    6,
+    3,
+    0
+  ],
+  "crop": {
+    "left": 57,
+    "top": 4,
+    "width": 164,
+    "height": 259
+  },
+  "sourceSha256": "c156ac8a7979ce8ff3f091b62f89468d771905464118e9dee011424664a74f06"
+}

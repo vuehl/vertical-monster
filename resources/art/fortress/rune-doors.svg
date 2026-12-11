@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="497" viewBox="0 0 512 497">
+  <!-- The shoulders and sill tuck under rune-arch.png. Both states share its footprint. -->
+  <defs>
+    <path id="opening" d="M75 413V217Q75 98 191 59Q230 48 256 27Q282 48 321 59Q437 98 437 217V413Z"/>
+    <clipPath id="inset"><use xlink:href="#opening"/></clipPath>
+    <linearGradient id="iron" x2=".76" y2="1">
+      <stop stop-color="#77829e"/><stop offset=".38" stop-color="#424968"/><stop offset=".68" stop-color="#33364f"/><stop offset="1" stop-color="#232537"/>
+    </linearGradient>
+    <linearGradient id="recess" x2=".9" y2="1">
+      <stop stop-color="#24283f"/><stop offset=".52" stop-color="#3a405b"/><stop offset="1" stop-color="#4f4b67"/>
+    </linearGradient>
+    <linearGradient id="brass" x2=".3" y2="1">
+      <stop stop-color="#f0d3a3"/><stop offset=".35" stop-color="#b59877"/><stop offset="1" stop-color="#635369"/>
+    </linearGradient>
+    <g id="leaf">
+      <path d="M74 30H254V414H74Z" fill="url(#iron)"/>
+      <path d="M86 164L241 70V201L192 237L86 211ZM90 265L188 288L240 268V408H90Z" fill="url(#recess)" stroke="#24273e" stroke-width="6"/>
+      <path d="M93 166L238 79M91 212L191 237L239 203M94 268L188 292L237 274" fill="none" stroke="#9290a8" stroke-width="3"/>
+      <path d="M105 212V151M126 216V140M210 145L229 132L229 157L212 170Z" fill="none" stroke="#626580" stroke-width="3"/>
+      <path d="M102 310L135 319L197 390L160 377Z" fill="#505570"/>
+      <path d="M80 223L189 247L229 223L241 238L191 270L80 247Z" fill="#232538" stroke="#252337" stroke-width="4"/>
+      <path d="M80 219L189 243L231 218L241 233L191 263L80 240Z" fill="url(#brass)" stroke="#413747" stroke-width="3"/>
+      <path d="M86 222L189 246L230 222" fill="none" stroke="#ddc5a1" stroke-width="3"/>
+      <g fill="#4b495c" stroke="#d0b791" stroke-width="3">
+        <circle cx="126" cy="238" r="5"/><circle cx="187" cy="252" r="5"/>
+      </g>
+      <path d="M243 45H254V414H243Z" fill="#67697f"/><path d="M251 45H256V414H251Z" fill="#212335"/>
+    </g>
+  </defs>
+  <use xlink:href="#opening" fill="#242335"/>
+  <g clip-path="url(#inset)">
+    <use xlink:href="#leaf"/><use xlink:href="#leaf" transform="translate(512) scale(-1 1)"/>
+    <use xlink:href="#opening" fill="none" stroke="#25263d" stroke-width="18"/>
+  </g>
+  <path d="M256 182L298 232L256 282L214 232Z" fill="#211e32" stroke="#242032" stroke-width="6"/>
+  <path d="M256 180L297 229L256 277L215 229Z" fill="url(#brass)" stroke="#69596a" stroke-width="4"/>
+  <path d="M221 228L256 187L290 227" fill="none" stroke="#f2d9a7" stroke-width="4"/>
+  <path d="M256 199L280 229L256 258L232 229Z" fill="#4b4057" stroke="#6e5e6b" stroke-width="3"/>
+  <path d="M256 213a8 8 0 0 1 4 15l4 14h-16l4-14a8 8 0 0 1 4-15Z" fill="#211e32" stroke="#c6a990" stroke-width="2.5"/>
+</svg>

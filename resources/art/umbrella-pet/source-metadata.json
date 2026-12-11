@@ -1,0 +1,115 @@
+{
+  "image": "../minigame/pet/atlas.png",
+  "size": {
+    "w": 2048,
+    "h": 1536
+  },
+  "columns": 8,
+  "rows": 6,
+  "cellSize": {
+    "w": 256,
+    "h": 256
+  },
+  "frameCount": 48,
+  "frameOrder": "row-major",
+  "origin": "top-left",
+  "fps": 96,
+  "sourceSequenceDurationSeconds": 0.5,
+  "sourceTimingNote": "96 帧/秒是美术序列的参考帧率，按此速度顺序播放 48 张原帧为 0.5 秒。",
+  "controller": {
+    "module": "小伞-追击轨迹.mjs",
+    "action": "撑伞起飞、沿浅弧追敌、减速命中、回位收伞",
+    "durationMode": "target-distance",
+    "outboundSpeedMultiplier": 1.5,
+    "export": "createUmbrellaSeeker",
+    "drives": [
+      "frame",
+      "x",
+      "z",
+      "lift",
+      "bank"
+    ],
+    "phases": [
+      "idle",
+      "launch",
+      "chase",
+      "spin",
+      "return",
+      "close"
+    ],
+    "note": "用 start(owner,enemies) 发起追击，逐帧调用 update(dt,owner,enemies)，dt 以秒计。frame 对应图集帧序号。用地面坐标 x、z 及抬升量 lift 定位脚锚。bank 为画面内侧倾的弧度，正值表示伞顶向右倾，绕脚锚旋转。地面影子跟随 x、z。仅在 strikeId 有值时向该怪物结算一次命中。"
+  },
+  "anchorNormalized": {
+    "x": 0.5,
+    "y": 0.8984375
+  },
+  "anchorInCellPx": {
+    "x": 128,
+    "y": 230
+  },
+  "sequence": {
+    "directory": "序列帧_512",
+    "filePattern": "%02d.png",
+    "start": 0,
+    "end": 47,
+    "size": {
+      "w": 512,
+      "h": 512
+    },
+    "anchorPx": {
+      "x": 256,
+      "y": 460
+    }
+  },
+  "sourceFrameRanges": {
+    "open": {
+      "fromFrame": 0,
+      "toFrame": 16
+    },
+    "fullTurn": {
+      "fromFrame": 16,
+      "toFrame": 31,
+      "angleDegrees": 360,
+      "elapsedFrameIntervals": 15,
+      "sourceElapsedSeconds": 0.15625
+    },
+    "close": {
+      "fromFrame": 31,
+      "toFrame": 47
+    },
+    "synchronizedParts": [
+      "伞面",
+      "伞柄",
+      "木屐"
+    ],
+    "note": "原画阶段在交界处共用关键帧。伞面、伞柄与木屐已合成在同一张帧图中。"
+  },
+  "displayScale": {
+    "relativeToHeroStandingVisibleHeight": 0.6,
+    "referenceFrame": 0,
+    "visibleAlphaMin": 8,
+    "sequenceReference": {
+      "boundsPx": {
+        "x": 108,
+        "y": 175,
+        "w": 291,
+        "h": 285
+      },
+      "visibleHeightPx": 285
+    },
+    "atlasReference": {
+      "boundsPx": {
+        "x": 54,
+        "y": 87,
+        "w": 146,
+        "h": 143
+      },
+      "visibleHeightPx": 143
+    },
+    "apply": "从双角色站姿图中排除透明边距，以可见像素的上、下边界测量站高。目标小伞站高 = 局内主角站高 × 0.60。用目标站高除以所用图源的参考帧可见高度，得到等比缩放倍数；所有攻击帧共用此倍数，并对齐脚底锚点。",
+    "calibrationExamplePx": {
+      "heroStandingVisibleHeight": 55,
+      "umbrellaStandingVisibleHeight": 33
+    }
+  }
+}

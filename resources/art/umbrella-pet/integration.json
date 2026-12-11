@@ -1,0 +1,34 @@
+{
+  "sourceArchive": "小伞独立包-飞出提速50.zip",
+  "replacementPetId": 2001,
+  "name": "小伞",
+  "files": [
+    {
+      "path": "resources/public/assets/glyphs/umbrella-pet.png",
+      "sha256": "f59762f520b853fa7ac2ac29b347b1215a7d3440edfbb56b177c5dfcf5999928"
+    },
+    {
+      "path": "source/src/actors/umbrella-seeker.js",
+      "sha256": "130fe61c68822157d0b3cf11a10dce22b4051694bdb36a125396aa95df97f454"
+    }
+  ],
+  "outboundSpeedMultiplier": 1.5,
+  "standingHeightRelativeToHero": 0.6,
+  "sourceAtlasCopiedUnchanged": true,
+  "sourceControllerCopiedUnchanged": true,
+  "activePetSpecies": [
+    2001
+  ],
+  "attacksFromOpening": true,
+  "killRequirement": 0,
+  "spinGlowColor": "#C4162E",
+  "rotationSeconds": 0.15625,
+  "impactSpins": 2,
+  "facePreserved": true,
+  "controllerChanges": "None. Restored byte-identical source controller, original rotation speed, face frames and path.",
+  "idleBreathing": {
+    "liftRange": 0.28,
+    "periodSeconds": 2.4,
+    "attackFadeSeconds": 0.0833
+  }
+}

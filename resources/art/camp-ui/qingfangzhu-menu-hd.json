@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-10",
+  "tool": "built-in image_gen",
+  "source": "resources/public/assets/ui-paper/camp-forms.webp, top-middle character",
+  "supportingReference": "codex-clipboard-2efefbc2-2685-4f64-9a44-17c6f6368682.png",
+  "output": "resources/public/assets/glyphs/qingfangzhu-menu-hd.png",
+  "prompt": "Use case: identity-preserve. Asset type: transparent 2D game character menu sprite. Image 1 is the existing sprite atlas: edit ONLY the turquoise straw-hatted character in the TOP MIDDLE cell (second column, top row). Image 2 is a screenshot showing that exact character currently on a purple magic circle and is only a pose/identity reference. Deliver ONE isolated full-body high-resolution version of this same top-middle character on a truly transparent background, centered in a 1024x1024 square with 8% clear margin. Restore crisp clean cartoon ink outlines and flat cel-shaded detail lost in the 128px source. Preserve the exact shape and proportions, orange wide straw hat and bent tip, half-lidded single purple eye, subtle sly smile, turquoise face and belly, long purple scarf/cape, golden prayer bead necklace, two turquoise hands and curled ghost-tail body, same three-quarter orientation and pose. No character redesign, no feet, no detached floating flames, no glow or shadow, no magic circle or scenery, no UI, no text, no other characters. Faithfully redraw existing edges, avoiding blur and adding no new ornaments.",
+  "registration": {
+    "source": [
+      205,
+      53,
+      844,
+      1121
+    ],
+    "destinationIn128Cell": [
+      13,
+      3,
+      101,
+      122
+    ]
+  },
+  "scope": "Menu illustration; battle sprite assets unchanged."
+}

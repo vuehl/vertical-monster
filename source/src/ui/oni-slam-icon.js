@@ -1,0 +1,41 @@
+// A single face for the shop, character sheet and battle button. Keep the
+// crater and the two crests in the reference's 130-unit coordinates.
+export function drawSlamMark({ctx,paint}){
+  ctx.scale(100/130,100/130);
+  const disc='M65 1 C100.35 1 129 29.65 129 65 C129 100.35 100.35 129 65 129 C29.65 129 1 100.35 1 65 C1 29.65 29.65 1 65 1 Z';
+  paint(disc,'#902d24',1,'#70291e');
+  const enamel=ctx.createRadialGradient(32,16,0,32,16,123);
+  enamel.addColorStop(0,'#fd9868');enamel.addColorStop(.26,'#f9713c');
+  enamel.addColorStop(.47,'#f54f20');enamel.addColorStop(.78,'#dc3e25');enamel.addColorStop(1,'#b82d27');
+  paint('M65 2.7 C99.7 2.7 127.3 30 127.3 64 C127.3 98 99 125 65 125 C31 125 2.7 98 2.7 64 C2.7 30 30.3 2.7 65 2.7 Z',enamel,0);
+  paint('M6 46 C14 15 47 -6 82 5 C47 -2 19 17 6 46 Z','#ffb677',0);
+  paint('M5 79 C19 130 100 149 125 79 C107 140 22 139 5 79 Z','#7d242533',0);
+
+  const outer='M7 67 C8 59 10 53 16 48 C13 55 17 54 21 48 L29 39 C25 47 30 46 36 39 C42 33 49 30 57 28 C45 37 56 40 70 31 C67 37 79 35 86 31 C85 35 91 33 94 26 C92 43 105 49 105 42 C112 48 116 54 116 59 L111 55 L110 59 C107 48 92 46 85 47 C88 43 75 40 64 43 C67 40 57 40 47 44 L49 41 C35 42 27 49 34 52 C18 52 14 64 16 69 L20 65 C18 73 23 79 34 81 C26 86 43 92 59 85 C53 95 79 97 74 90 C86 89 95 82 102 76 C104 82 114 75 107 60 C112 66 119 70 116 60 C121 65 124 70 124 75 C114 69 108 84 111 89 C100 83 90 99 82 103 C91 90 58 103 35 104 C49 94 27 91 19 93 C26 84 11 84 7 74 C11 75 14 72 11 65 Z';
+  const inner='M28 59 C34 64 33 57 40 52 C40 60 51 48 57 45 C53 51 62 53 77 47 C73 54 90 58 90 53 C94 55 97 61 100 65 C88 61 90 70 95 74 C80 71 83 81 75 84 C73 81 67 82 63 86 C64 79 47 79 42 84 C46 74 29 76 26 70 C35 72 29 65 28 59 Z M42 60 C43 63 35 64 40 69 C42 71 46 70 48 69 C45 75 53 77 59 75 C62 80 77 74 79 72 C85 71 88 67 81 65 C90 58 73 56 72 59 C72 55 63 54 59 58 C55 54 43 56 42 60 Z';
+  const gold=ctx.createLinearGradient(0,30,0,102);
+  gold.addColorStop(0,'#ffd571');gold.addColorStop(.2,'#ff9d20');
+  gold.addColorStop(.37,'#ffcc60');gold.addColorStop(.52,'#ffa522');
+  gold.addColorStop(.7,'#ffcf65');gold.addColorStop(.85,'#ffb437');gold.addColorStop(1,'#ff8e16');
+  for(const crest of [outer,inner]){
+    ctx.save();ctx.translate(0,2.4);paint(crest,'#bf360c',1.4,'#dd4b10');ctx.restore();
+    paint(crest,null,3.5,'rgba(255,159,27,.32)');
+    paint(crest,gold,1,'#ffcd55');
+  }
+
+  // Ivory streaks taper into the direction of rotation.
+  const light=ctx.createLinearGradient(0,30,0,101);
+  light.addColorStop(0,'#fffdd7');light.addColorStop(.21,'#ffde79');light.addColorStop(.4,'#fffbc7');
+  light.addColorStop(.62,'#fff2a1');light.addColorStop(.83,'#fff9c6');light.addColorStop(1,'#ffe480');
+  paint('M9 64 C11 58 13 54 15 51 C13 59 21 52 26 43 C23 53 36 43 42 36 L54 30 C42 40 39 42 30 46 C25 48 20 54 18 60 L18 56 Z M45 43 C53 37 61 39 68 33 C65 40 76 40 87 34 L89 35 L93 29 L89 42 C86 36 74 37 67 41 C67 37 53 41 45 43 Z M88 45 C97 40 101 50 107 46 L115 56 C106 47 98 46 88 45 Z',light,0);
+  paint('M9 75 C14 74 16 70 19 67 C17 78 28 81 32 82 C24 87 42 92 57 86 C52 91 47 92 46 97 C43 89 31 90 23 91 C29 82 21 80 15 78 L12 76 Z M38 103 C46 99 48 94 59 96 C75 100 92 87 101 78 C100 83 110 79 111 71 C111 83 97 85 91 92 L93 88 L80 95 L89 93 L84 99 C81 92 59 103 38 103 Z M107 62 C112 70 117 70 117 64 L123 73 C116 70 110 80 107 83 C112 74 111 69 107 62 Z',light,0);
+  paint('M30 61 C35 63 36 57 39 54 C40 60 51 49 54 48 C54 54 66 53 75 48 C71 56 89 59 91 55 L96 63 C89 58 84 62 81 63 C84 57 72 54 71 58 C69 54 61 53 59 56 C54 52 45 55 41 60 C34 62 39 72 46 71 L42 74 C40 70 33 73 28 71 C36 72 39 66 30 61 Z',light,0);
+  paint('M44 81 C51 75 56 78 59 76 C67 80 79 75 82 72 C88 71 87 66 86 64 C89 68 89 71 92 72 C81 71 83 79 76 81 C73 78 67 80 65 83 C64 78 52 77 44 81 Z','#fff4ac',0);
+  paint('M8 74 C16 75 16 67 19 66 C16 74 21 79 27 81 C20 80 17 76 16 73 Z M21 89 C36 81 31 95 58 86 C42 95 37 87 21 89 Z M37 104 C46 102 46 95 65 97 C49 98 51 103 37 104 Z M77 90 C92 87 95 81 102 77 C99 82 94 88 77 90 Z M90 43 C106 46 107 43 114 54 C108 46 100 50 90 43 Z','#fff3a1',0);
+  paint('M10 60 L16 50 L13 58 Z M24 48 C39 43 40 33 55 29 C42 35 43 42 24 48 Z M69 41 C79 35 89 37 93 28 C90 39 80 36 69 41 Z M46 54 L56 46 L53 51 Z M65 52 L75 48 L72 51 Z M72 79 C82 74 83 72 90 72 C81 74 79 79 72 79 Z M46 94 C56 93 57 98 70 96 L59 98 Z','#fffbd8',0);
+
+  paint('M43 62 L52 62 L54 59 L59 63 L68 60 L70 64 L80 64 L74 67 L82 71 L71 70 L67 75 L61 71 L52 74 L52 70 L43 67 L52 65 Z','#ab390d',0);
+  paint('M44 67 L54 66 L50 63 L56 64 L54 60 L61 64 L69 61 L68 65 L78 64 L71 68 L67 69 L65 74 L60 70 L53 73 L53 70 Z','#641703',0);
+  paint('M48 67 L56 67 L56 65 L61 67 L66 65 L64 69 L58 68 L54 70 L54 68 Z','#3e1006',0);
+  paint('M44 61 L50 58 L55 61 L52 62 L48 61 Z M69 69 L76 67 L81 69 L73 71 Z','#ffa130',0);
+}
